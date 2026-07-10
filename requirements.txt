@@ -1,0 +1,10 @@
+flask
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+
+numpy
+pandas
+python-dotenv
+requests
